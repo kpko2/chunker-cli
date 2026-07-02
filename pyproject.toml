@@ -1,0 +1,9 @@
+[project]
+name = "chunker-cli"
+version = "0.1.0"
+description = "Sentence-aware text chunker with overlap and a sqlite chunk store."
+authors = [{ name = "Diogo Pereira" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+chunker = "chunker.cli:main"
